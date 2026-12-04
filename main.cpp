@@ -5,7 +5,7 @@
 
 int main(int argc, char** argv) {
     google::InitGoogleLogging("wnworker");
-    gflags::SetVersionString("whynot");
+    gflags::SetVersionString("000.001.002");
     gflags::ParseCommandLineFlags(&argc, &argv, true);
     FLAGS_logtostderr = true;
 
