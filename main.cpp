@@ -3,9 +3,11 @@
 
 #include "WNWorker.h"
 
+#define VERSION_NUMBER "000.001.002"
+
 int main(int argc, char** argv) {
     google::InitGoogleLogging("wnworker");
-    gflags::SetVersionString("000.001.002");
+    gflags::SetVersionString(VERSION_NUMBER);
     gflags::ParseCommandLineFlags(&argc, &argv, true);
     FLAGS_logtostderr = true;
 
